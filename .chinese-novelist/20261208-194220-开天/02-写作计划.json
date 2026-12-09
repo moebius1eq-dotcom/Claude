@@ -5,7 +5,7 @@
   "totalChapters": 30,
   "minWordsPerChapter": 3000,
   "createdAt": "2026-12-08T19:52:21+00:00",
-  "updatedAt": "2026-12-09T20:39:45.551Z",
+  "updatedAt": "2026-12-09T20:55:40.335Z",
   "status": "in_progress",
   "writingMode": "serial",
   "chapters": [
@@ -13,25 +13,28 @@
       "chapterNumber": 1,
       "title": "瓦砾",
       "filePath": "第01章-瓦砾.md",
-      "status": "validating",
+      "status": "completed",
       "wordCount": 6094,
       "wordCountPass": true,
       "retryCount": 0,
-      "userReview": "revised_pending",
-      "summaryPass": false,
+      "userReview": "approved",
+      "summaryPass": true,
       "validatedContentHash": "0fb0e9e7da65497a6fc0",
-      "summaryHash": null,
+      "summaryHash": "7bf8bb612e55b54e619e",
       "revisionRound": 3
     },
     {
       "chapterNumber": 2,
       "title": "长街",
       "filePath": "第02章-长街.md",
-      "status": "pending",
-      "wordCount": null,
-      "wordCountPass": null,
+      "status": "validating",
+      "wordCount": 6165,
+      "wordCountPass": true,
       "retryCount": 0,
-      "userReview": "not_started"
+      "userReview": "pending",
+      "summaryPass": false,
+      "validatedContentHash": "d51dd12ebcb1cbb1548d",
+      "summaryHash": null
     },
     {
       "chapterNumber": 3,
@@ -320,11 +323,11 @@
     "approvalPhrase": "通过，写下一章",
     "autoContinue": false,
     "chaptersPerRun": 1,
-    "currentChapter": 1,
-    "lastApprovedChapter": 0,
+    "currentChapter": 2,
+    "lastApprovedChapter": 1,
     "onRevisionRequest": "只修改当前章，改完再交，仍停下等审",
     "awaitingUserReview": true,
-    "pendingOnApproval": "第1章获用户放行后再做：写入 99-章节摘要.md、回填 03-文风基准.md「本书校准段落」、把本章 status 置为 completed、lastApprovedChapter 改为 1。",
+    "pendingOnApproval": "每章获用户放行后再做：写入 99-章节摘要.md、把该章 status 置为 completed、lastApprovedChapter 加一。",
     "revisionLog": [
       {
         "chapter": 1,
@@ -346,6 +349,12 @@
         "date": "2026-12-09",
         "what": "局势锚点里“屠城的兵”改为“那伙兵”：读者到此处只见过午时回忆里披甲持矛的兵和一座没声的城，“屠城”二字属提前交底。",
         "status": "已改，待用户最终确认"
+      },
+      {
+        "chapter": 1,
+        "date": "2026-12-09",
+        "what": "用户交代第2章写法并说“写完发我”，视为第1章放行；已回填摘要与文风校准段落。",
+        "status": "第1章定稿"
       }
     ]
   },
