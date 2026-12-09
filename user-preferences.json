@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "preferences": {
+    "favoriteGenres": ["武侠仙侠", "奇幻玄幻"],
+    "preferredProtagonist": ["男性主角（独角戏）"],
+    "preferredPerspective": ["第三人称限制视角（主角为主，偶切旁人）"],
+    "preferredTone": ["紧张刺激（快节奏、高冲突、悬念驱动）", "古风文学质感"],
+    "typicalChapterCount": 30,
+    "styleReferences": ["《剑来》", "《盖世神医》"],
+    "dislikes": ["水文慢铺垫", "圣母主角", "放虎归山", "无脑种马", "AI腔与说教总结", "刀剑主武器套路", "火系水系龙凤图腾", "系统与属性面板", "女主受辱或送女", "反派降智"],
+    "creationHistory": []
+  }
+}

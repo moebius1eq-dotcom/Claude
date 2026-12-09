@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "novelName": "开天",
+  "projectPath": "./.chinese-novelist/20261208-194220-开天",
+  "totalChapters": 30,
+  "minWordsPerChapter": 3000,
+  "createdAt": "2026-12-08T19:52:21+00:00",
+  "updatedAt": "2026-12-08T20:57:19+00:00",
+  "status": "in_progress",
+  "writingMode": "serial",
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "瓦砾",
+      "filePath": "第01章-瓦砾.md",
+      "status": "validating",
+      "wordCount": 5965,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "userReview": "revised_pending",
+      "summaryPass": false,
+      "validatedContentHash": "ddfdf7c590b9f3f10b58",
+      "summaryHash": null,
+      "revisionRound": 1
+    },
+    {
+      "chapterNumber": 2,
+      "title": "长街",
+      "filePath": "第02章-长街.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 3,
+      "title": "活不过今夜",
+      "filePath": "第03章-活不过今夜.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 4,
+      "title": "拾骸人",
+      "filePath": "第04章-拾骸人.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 5,
+      "title": "十九个逃兵",
+      "filePath": "第05章-十九个逃兵.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 6,
+      "title": "事了拂衣",
+      "filePath": "第06章-事了拂衣.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 7,
+      "title": "死人不付诊金",
+      "filePath": "第07章-死人不付诊金.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 8,
+      "title": "石梁镇",
+      "filePath": "第08章-石梁镇.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 9,
+      "title": "一纸契",
+      "filePath": "第09章-一纸契.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 10,
+      "title": "风大",
+      "filePath": "第10章-风大.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 11,
+      "title": "交租",
+      "filePath": "第11章-交租.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 12,
+      "title": "镇魂钉",
+      "filePath": "第12章-镇魂钉.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 13,
+      "title": "瓮",
+      "filePath": "第13章-瓮.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 14,
+      "title": "少一个",
+      "filePath": "第14章-少一个.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 15,
+      "title": "无常",
+      "filePath": "第15章-无常.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 16,
+      "title": "云中",
+      "filePath": "第16章-云中.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 17,
+      "title": "骸料场",
+      "filePath": "第17章-骸料场.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 18,
+      "title": "十七",
+      "filePath": "第18章-十七.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 19,
+      "title": "清魂丹",
+      "filePath": "第19章-清魂丹.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 20,
+      "title": "疫营",
+      "filePath": "第20章-疫营.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 21,
+      "title": "一夜白",
+      "filePath": "第21章-一夜白.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 22,
+      "title": "借一步说话",
+      "filePath": "第22章-借一步说话.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 23,
+      "title": "冬至",
+      "filePath": "第23章-冬至.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 24,
+      "title": "万家灯",
+      "filePath": "第24章-万家灯.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 25,
+      "title": "算错了",
+      "filePath": "第25章-算错了.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 26,
+      "title": "三万七千步",
+      "filePath": "第26章-三万七千步.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 27,
+      "title": "不赊",
+      "filePath": "第27章-不赊.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 28,
+      "title": "天开",
+      "filePath": "第28章-天开.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 29,
+      "title": "找到了",
+      "filePath": "第29章-找到了.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    },
+    {
+      "chapterNumber": 30,
+      "title": "既白",
+      "filePath": "第30章-既白.md",
+      "status": "pending",
+      "wordCount": null,
+      "wordCountPass": null,
+      "retryCount": 0,
+      "userReview": "not_started"
+    }
+  ],
+  "reviewPolicy": {
+    "mode": "single-chapter-approval",
+    "rule": "严格单章确认制：每次只写用户当前指定的一章，写完立刻停笔并把正文交给用户阅读、打分、修改。用户明确回复“通过，写下一章”之前，禁止生成后续任何章节的正文，不预写，不囤稿。本规则优先于技能自带的连写流程。",
+    "approvalPhrase": "通过，写下一章",
+    "autoContinue": false,
+    "chaptersPerRun": 1,
+    "currentChapter": 1,
+    "lastApprovedChapter": 0,
+    "onRevisionRequest": "只修改当前章，改完再交，仍停下等审",
+    "awaitingUserReview": true,
+    "pendingOnApproval": "第1章获用户放行后再做：写入 99-章节摘要.md、回填 03-文风基准.md「本书校准段落」、把本章 status 置为 completed、lastApprovedChapter 改为 1。",
+    "revisionLog": [
+      {
+        "chapter": 1,
+        "round": 1,
+        "date": "2026-12-08",
+        "what": "用户审读后给出六处路标修改（骸山/骸行当场翻译、回忆加时间边界、九人后加局势锚点、章首引子换直白版）；同时新增文风铁律「说人话、给路标」写入 03-文风基准.md 负面清单。",
+        "status": "已改，待用户最终确认"
+      }
+    ]
+  },
+  "serialization": {
+    "scale": "千万字史诗长篇，3000章以上，多纪元滚动连载",
+    "rollingUnit": 30,
+    "epochs": [
+      {
+        "index": 1,
+        "name": "长夜人间篇",
+        "plannedChapters": 1020,
+        "parts": 6,
+        "volumes": 34
+      },
+      {
+        "index": 2,
+        "name": "旧天废墟与诸天万界",
+        "plannedChapters": "2000+",
+        "status": "预留"
+      }
+    ],
+    "currentRound": {
+      "epoch": 1,
+      "part": "第一部《归藏》",
+      "volume": "卷一《雁回》",
+      "chapters": "1-30"
+    },
+    "note": "totalChapters 与 chapters 只登记当前这一轮的30章；下一轮细纲确认后追加。"
+  },
+  "chapterMinWordsOverride": {
+    "1": 3200
+  }
+}
