@@ -5,7 +5,7 @@
   "totalChapters": 30,
   "minWordsPerChapter": 3000,
   "createdAt": "2026-12-08T19:52:21+00:00",
-  "updatedAt": "2026-12-08T20:57:19+00:00",
+  "updatedAt": "2026-12-09T20:36:07.521Z",
   "status": "in_progress",
   "writingMode": "serial",
   "chapters": [
@@ -14,14 +14,14 @@
       "title": "瓦砾",
       "filePath": "第01章-瓦砾.md",
       "status": "validating",
-      "wordCount": 5965,
+      "wordCount": 6095,
       "wordCountPass": true,
       "retryCount": 0,
       "userReview": "revised_pending",
       "summaryPass": false,
-      "validatedContentHash": "ddfdf7c590b9f3f10b58",
+      "validatedContentHash": "4151dbd2f265405f127c",
       "summaryHash": null,
-      "revisionRound": 1
+      "revisionRound": 2
     },
     {
       "chapterNumber": 2,
@@ -331,6 +331,13 @@
         "round": 1,
         "date": "2026-12-08",
         "what": "用户审读后给出六处路标修改（骸山/骸行当场翻译、回忆加时间边界、九人后加局势锚点、章首引子换直白版）；同时新增文风铁律「说人话、给路标」写入 03-文风基准.md 负面清单。",
+        "status": "已改，待用户最终确认"
+      },
+      {
+        "chapter": 1,
+        "round": 2,
+        "date": "2026-12-09",
+        "what": "局势锚点改为不预支“六十骑”的版本（数完九人时尚未审问兵卒）；“旧天”释义统一为“三千年前天还没倾、轮回还没碎的那个年月”，并在章末备注与词典标注旧天（天倾前）与天开为同一体系伏笔。",
         "status": "已改，待用户最终确认"
       }
     ]
