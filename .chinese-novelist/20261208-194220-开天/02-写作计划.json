@@ -5,7 +5,7 @@
   "totalChapters": 30,
   "minWordsPerChapter": 3000,
   "createdAt": "2026-12-08T19:52:21+00:00",
-  "updatedAt": "2026-12-09T20:36:07.521Z",
+  "updatedAt": "2026-12-09T20:39:45.551Z",
   "status": "in_progress",
   "writingMode": "serial",
   "chapters": [
@@ -14,14 +14,14 @@
       "title": "瓦砾",
       "filePath": "第01章-瓦砾.md",
       "status": "validating",
-      "wordCount": 6095,
+      "wordCount": 6094,
       "wordCountPass": true,
       "retryCount": 0,
       "userReview": "revised_pending",
       "summaryPass": false,
-      "validatedContentHash": "4151dbd2f265405f127c",
+      "validatedContentHash": "0fb0e9e7da65497a6fc0",
       "summaryHash": null,
-      "revisionRound": 2
+      "revisionRound": 3
     },
     {
       "chapterNumber": 2,
@@ -338,6 +338,13 @@
         "round": 2,
         "date": "2026-12-09",
         "what": "局势锚点改为不预支“六十骑”的版本（数完九人时尚未审问兵卒）；“旧天”释义统一为“三千年前天还没倾、轮回还没碎的那个年月”，并在章末备注与词典标注旧天（天倾前）与天开为同一体系伏笔。",
+        "status": "已改，待用户最终确认"
+      },
+      {
+        "chapter": 1,
+        "round": 3,
+        "date": "2026-12-09",
+        "what": "局势锚点里“屠城的兵”改为“那伙兵”：读者到此处只见过午时回忆里披甲持矛的兵和一座没声的城，“屠城”二字属提前交底。",
         "status": "已改，待用户最终确认"
       }
     ]
